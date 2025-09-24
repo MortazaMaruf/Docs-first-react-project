@@ -1,0 +1,4 @@
+@import "tailwindcss";
+::selection{
+    color:rgb(214, 137, 21);
+}
